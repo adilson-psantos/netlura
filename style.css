@@ -1,0 +1,546 @@
+/* ========== LIGHT MODE STYLES ========== */
+.light-mode {
+    /* Fundo branco para light mode */
+    background-color: #fff !important;
+    /* Texto escuro para contraste */
+    color: #000 !important;
+}
+
+.light-mode header h1 {
+    /* Título em vermelho escuro para light mode */
+    color: #b20710 !important;
+}
+
+.light-mode .profile:hover img {
+    /* Borda mais escura no hover para light mode */
+    border-color: #b20710 !important;
+}
+
+.light-mode footer {
+    /* Footer mais escuro para light mode */
+    color: #666 !important;
+}
+
+/* ========== DARK MODE STYLES ========== */
+.dark-mode {
+    /* Fundo preto para dark mode */
+    background-color: #000 !important;
+    /* Texto branco para dark mode */
+    color: #fff !important;
+}
+
+.dark-mode header h1 {
+    /* Título vermelho Netflix para dark mode */
+    color: #e50914 !important;
+}
+
+.dark-mode .profile:hover img {
+    /* Borda vermelha Netflix no hover */
+    border-color: #e50914 !important;
+}
+
+.dark-mode footer {
+    /* Footer transparente para dark mode */
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* ========== RESET BÁSICO ========== */
+* {
+    /* Remove margens padrão de todos os elementos */
+    margin: 0;
+    /* Remove preenchimento padrão de todos os elementos */
+    padding: 0;
+    /* Calcula a largura total incluindo bordas e preenchimento */
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    /* Define a fonte principal para todo o texto */
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    /* Define fundo preto característico da Netflix */
+    background-color: #000;
+    /* Define cor do texto em branco */
+    color: #fff;
+    /* Define altura mínima para preencher toda a tela */
+    min-height: 100vh;
+    /* Ativa o layout flexível */
+    display: flex;
+    /* Alinha elementos na vertical */
+    flex-direction: column;
+    /* Centraliza conteúdo verticalmente */
+    justify-content: center;
+    /* Centraliza conteúdo horizontalmente */
+    align-items: center;
+    /* Adiciona espaço interno de 20px em todos os lados */
+    padding: 20px;
+}
+
+/* Header */
+header {
+    /* Alinha todo o texto do header ao centro */
+    text-align: center;
+    /* Adiciona espaço abaixo do header */
+    margin-bottom: 40px;
+}
+
+header h1 {
+    /* Define tamanho grande para o título */
+    font-size: 3rem;
+    /* Deixa o título mais grosso/escuro */
+    font-weight: 700;
+    /* Espaço entre o título e o parágrafo */
+    margin-bottom: 10px;
+    /* Vermelho característico da Netflix */
+    color: #e50914;
+}
+
+header p {
+    /* Tamanho do subtítulo */
+    font-size: 1.2rem;
+    /* Deixa o texto mais transparente (80% visível) */
+    opacity: 0.8;
+}
+
+/* Main */
+main {
+    /* Ocupa o espaço disponível restante */
+    flex: 1;
+    /* Ativa layout flexível */
+    display: flex;
+    /* Centraliza conteúdo horizontalmente */
+    justify-content: center;
+    /* Centraliza conteúdo verticalmente */
+    align-items: center;
+}
+
+/* Seção de perfis */
+section {
+    /* Liga a largura em 100% do container pai */
+    width: 100%;
+    /* Limita a largura máxima para não ficar muito largo */
+    max-width: 800px;
+}
+
+/* Lista de perfis */
+.profiles {
+    /* Ativa o sistema de grade (grid) */
+    display: grid;
+    /* Cria 2 colunas iguais lado a lado */
+    grid-template-columns: repeat(2, 1fr);
+    /* Espaço entre os itens da grade */
+    gap: 30px;
+    /* Remove os pontos de lista padrão */
+    list-style: none;
+    /* Alinha os itens ao centro individualmente */
+    justify-items: center;
+}
+
+.profile-item {
+    /* Ativa layout flexível */
+    display: flex;
+    /* Centraliza o perfil horizontalmente */
+    justify-content: center;
+}
+
+/* Perfil individual */
+.profile {
+    /* Ativa layout flexível */
+    display: flex;
+    /* Alinha elementos na vertical */
+    flex-direction: column;
+    /* Centraliza todos os itens internos */
+    align-items: center;
+    /* Muda o cursor para indicar que é clicável */
+    cursor: pointer;
+    /* Define animação de 0.3s com efeito suave */
+    transition: transform 0.3s ease;
+    /* Espaço interno de 20px em todos os lados */
+    padding: 20px;
+    /* Arredonda os cantos */
+    border-radius: 8px;
+}
+
+.profile:hover {
+    /* Aumenta o tamanho em 5% quando o mouse passa por cima */
+    transform: scale(1.05);
+}
+
+.profile img {
+    /* Largura fixa da imagem */
+    width: 120px;
+    /* Altura fixa da imagem */
+    height: 120px;
+    /* Deixa a imagem totalmente redonda */
+    border-radius: 50%;
+    /* Garante que a imagem preencha o espaço sem distorcer */
+    object-fit: cover;
+    /* Espaço abaixo da imagem */
+    margin-bottom: 15px;
+    /* Borda transparente inicial (não visível) */
+    border: 3px solid transparent;
+    /* Anima a mudança da cor da borda */
+    transition: border-color 0.3s ease;
+}
+
+.profile:hover img {
+    /* Muda a cor da borda para vermelho quando passa o mouse */
+    border-color: #e50914;
+}
+
+.profile p {
+    /* Tamanho do texto do nome do perfil */
+    font-size: 1.1rem;
+    /* Deixa o nome um pouco mais pesado */
+    font-weight: 500;
+    /* Alinha o texto ao centro */
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    /* Alinha todo o texto do footer ao centro */
+    text-align: center;
+    /* Espaço acima do footer */
+    margin-top: 40px;
+    /* Tamanho pequeno para o footer */
+    font-size: 0.9rem;
+    /* Deixa o footer mais transparente (60% visível) */
+    opacity: 0.6;
+}
+
+/* Classe para elementos invisíveis para leitores de tela */
+.sr-only {
+    /* Tira o elemento do fluxo normal da página */
+    position: absolute;
+    /* Largura muito pequena (praticamente invisível) */
+    width: 1px;
+    /* Altura muito pequena (praticamente invisível) */
+    height: 1px;
+    /* Remove preenchimento */
+    padding: 0;
+    /* Afasta o elemento para cima (mantém invisível) */
+    margin: -1px;
+    /* Esconde qualquer conteúdo que saia da caixa */
+    overflow: hidden;
+    /* Corta o elemento em um retângulo vazio */
+    clip: rect(0, 0, 0, 0);
+    /* Evita que o elemento quebre a linha */
+    white-space: nowrap;
+    /* Remove borda */
+    border: 0;
+}
+
+/* Responsividade */
+
+/* ========== MOBILE PEQUENO (até 480px) ========== */
+@media (max-width: 480px) {
+    /* Reduz padding em telas muito pequenas */
+    body {
+        padding: 15px;
+    }
+
+    /* Título bem menor para caber em telas pequenas */
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    /* Subtítulo reduzido */
+    header p {
+        font-size: 1rem;
+    }
+
+    /* Reduz margens do header */
+    header {
+        margin-bottom: 25px;
+    }
+
+    /* Perfis em coluna única para telas muito pequenas */
+    .profiles {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Seção ocupa toda largura disponível */
+    section {
+        max-width: 100%;
+    }
+
+    /* Imagens pequenas mas proporcionais */
+    .profile img {
+        width: 90px;
+        height: 90px;
+    }
+
+    /* Padding reduzido do perfil */
+    .profile {
+        padding: 15px;
+    }
+
+    /* Texto do perfil menor */
+    .profile p {
+        font-size: 1rem;
+    }
+
+    /* Footer ajustado */
+    footer {
+        margin-top: 25px;
+        font-size: 0.8rem;
+    }
+
+    /* Botão de toggle menor em mobile */
+    .theme-toggle {
+        width: 45px !important;
+        height: 45px !important;
+        font-size: 18px !important;
+        top: 15px !important;
+        right: 15px !important;
+    }
+}
+
+/* ========== MOBILE GRANDE / TABLET PEQUENO (481px a 768px) ========== */
+@media (min-width: 481px) and (max-width: 768px) {
+    /* Padding moderado */
+    body {
+        padding: 20px;
+    }
+
+    /* Título para tablets pequenos */
+    header h1 {
+        font-size: 2.4rem;
+    }
+
+    /* Subtítulo para tablets pequenos */
+    header p {
+        font-size: 1.1rem;
+    }
+
+    /* Margens do header ajustadas */
+    header {
+        margin-bottom: 35px;
+    }
+
+    /* 2 colunas para melhor aproveitamento do espaço */
+    .profiles {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    /* Seção com largura otimizada */
+    section {
+        max-width: 90vw;
+    }
+
+    /* Imagens proporcionais ao espaço */
+    .profile img {
+        width: 110px;
+        height: 110px;
+    }
+
+    /* Padding adequado */
+    .profile {
+        padding: 20px;
+    }
+
+    /* Footer reduzido */
+    footer {
+        margin-top: 35px;
+        font-size: 0.85rem;
+    }
+
+    /* Botão de toggle em tablets pequenos */
+    .theme-toggle {
+        width: 50px !important;
+        height: 50px !important;
+        font-size: 20px !important;
+    }
+}
+
+/* ========== TABLET (769px a 1024px) ========== */
+@media (min-width: 769px) and (max-width: 1024px) {
+    /* Padding padrão */
+    body {
+        padding: 25px;
+    }
+
+    /* Título aumentado para tablets */
+    header h1 {
+        font-size: 2.7rem;
+    }
+
+    /* Subtítulo para tablets */
+    header p {
+        font-size: 1.2rem;
+    }
+
+    /* Margens do header */
+    header {
+        margin-bottom: 40px;
+    }
+
+    /* 2 colunas otimizadas */
+    .profiles {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+    /* Seção ocupa boa parte da tela */
+    section {
+        max-width: 85vw;
+    }
+
+    /* Imagens maiores para tablets */
+    .profile img {
+        width: 130px;
+        height: 130px;
+    }
+
+    /* Padding generoso */
+    .profile {
+        padding: 25px;
+    }
+
+    /* Texto um pouco maior */
+    .profile p {
+        font-size: 1.1rem;
+    }
+
+    /* Footer padrão */
+    footer {
+        margin-top: 40px;
+        font-size: 0.9rem;
+    }
+
+    /* Botão de toggle em tablets */
+    .theme-toggle {
+        width: 55px !important;
+        height: 55px !important;
+        font-size: 22px !important;
+    }
+}
+
+/* ========== DESKTOP PEQUENO (1025px a 1440px) ========== */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    /* Padding padrão */
+    body {
+        padding: 30px;
+    }
+
+    /* Título grande para desktop */
+    header h1 {
+        font-size: 2.9rem;
+    }
+
+    /* Subtítulo para desktop */
+    header p {
+        font-size: 1.2rem;
+    }
+
+    /* Margens do header desktop */
+    header {
+        margin-bottom: 45px;
+    }
+
+    /* 2 colunas lado a lado com bom espaçamento */
+    .profiles {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 45px;
+    }
+
+    /* Seção com largura fixa otimizada */
+    section {
+        max-width: 900px;
+    }
+
+    /* Imagens grandes */
+    .profile img {
+        width: 140px;
+        height: 140px;
+    }
+
+    /* Padding maior do perfil */
+    .profile {
+        padding: 30px;
+    }
+
+    /* Text um pouco maior */
+    .profile p {
+        font-size: 1.15rem;
+    }
+
+    /* Footer desktop */
+    footer {
+        margin-top: 45px;
+        font-size: 0.95rem;
+    }
+
+    /* Botão de toggle em desktop pequeno */
+    .theme-toggle {
+        width: 60px !important;
+        height: 60px !important;
+        font-size: 24px !important;
+    }
+}
+
+/* ========== DESKTOP GRANDE (1441px em diante) ========== */
+@media (min-width: 1441px) {
+    /* Padding generoso */
+    body {
+        padding: 40px;
+    }
+
+    /* Título grande em desktop */
+    header h1 {
+        font-size: 3.2rem;
+    }
+
+    /* Subtítulo em desktop */
+    header p {
+        font-size: 1.3rem;
+    }
+
+    /* Margens do header em desktop grande */
+    header {
+        margin-bottom: 55px;
+    }
+
+    /* 2 colunas com mais espaço */
+    .profiles {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 55px;
+    }
+
+    /* Seção com largura máxima otimizada */
+    section {
+        max-width: 1100px;
+    }
+
+    /* Imagens bem grandes */
+    .profile img {
+        width: 160px;
+        height: 160px;
+    }
+
+    /* Padding generoso */
+    .profile {
+        padding: 35px;
+    }
+
+    /* Text grande */
+    .profile p {
+        font-size: 1.25rem;
+    }
+
+    /* Footer grande */
+    footer {
+        margin-top: 55px;
+        font-size: 1rem;
+    }
+
+    /* Botão de toggle em desktop grande */
+    .theme-toggle {
+        width: 65px !important;
+        height: 65px !important;
+        font-size: 26px !important;
+    }
+}
